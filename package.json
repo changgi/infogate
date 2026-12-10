@@ -1,0 +1,16 @@
+{
+  "name": "infogate",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Infogate — 행정정보 공동이용 대장의 승인·근거·동의·범위·기록·이상 이용·보안·보존·갱신을 여덟 신호로 판정하는 정적 도구 (KO/EN, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "NODE_OPTIONS=\"--require ./scripts/local-dns.cjs\" vitest run --pool=forks",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.9"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Infogate — 행정정보 공동이용 대장",
+  "short_name": "Infogate",
+  "description": "공공기관 행정정보 공동이용 대장의 승인·근거·동의·범위·기록·이상 이용·보안·보존·갱신을 여덟 신호로 판정하는 정적 도구.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f1f6",
+  "theme_color": "#2c3566",
+  "lang": "ko",
+  "icons": [
+    { "src": "assets/icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "assets/icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}
