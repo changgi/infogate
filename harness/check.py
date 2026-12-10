@@ -191,6 +191,9 @@ def h3_secrets() -> None:
 
 
 def h4_tests() -> None:
+    if not (ROOT / "node_modules/vitest/vitest.mjs").exists():
+        bad("H4", "단위 테스트", "npm install 먼저 (node_modules 없음) — 테스트 22건은 package.json 에 선언")
+        return
     env = {"PATH": NODE_PATH, "NODE_OPTIONS": "--require ./scripts/local-dns.cjs"}
     out = subprocess.run(
         [NODE, "node_modules/vitest/vitest.mjs", "run", "--pool=forks", "--reporter=dot"],
